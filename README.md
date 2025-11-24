@@ -56,13 +56,10 @@
 ### 🔹 **Loan Management Dashboard**
 React · Redux · MUI · API Integrations
 
-### 🔹 **EMI Plan Slider UI**
-Loan Selection · Interactive Sliders · Calculators
-
 ### 🔹 **Stripe / Razorpay / PayU Payment UI**
 Complete Payment Workflow · Secure & UX Focused
 
-### 🔹 **HopeGuard Landing Page**
+### 🔹 **Website Landing Page**
 Pixel-perfect · Fully responsive · SCSS
 
 ### 🔹 **Reusable Component Library**
